@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Employee Attrition Prediction</title>
+  <desc id="desc">A people-and-patterns illustration representing a predictive model exploring workplace data.</desc>
+  <defs>
+    <style>
+      text { font-family: "DM Sans", "Segoe UI", sans-serif; }
+      .signal { animation: signal 8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes signal { 50% { transform: scale(1.08); opacity: .72; } }
+      @media (prefers-reduced-motion: reduce) { .signal { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="#2e2637"/>
+  <path d="M0 304H1200" stroke="#4a3948" stroke-width="2"/>
+  <text x="52" y="58" fill="#edb39a" font-size="22" font-weight="700" letter-spacing="4">03  /  DATA SCIENCE</text>
+  <text x="52" y="128" fill="#fbfaff" font-size="54" font-weight="800" letter-spacing="-2">Employee Attrition Prediction</text>
+  <text x="54" y="184" fill="#e5d9e0" font-size="28">Exploring workplace patterns with a predictive model.</text>
+  <g fill="#edb39a" font-size="21" font-weight="700">
+    <rect x="52" y="244" width="111" height="38" rx="19" fill="#443444"/>
+    <text x="72" y="270">PYTHON</text>
+    <rect x="175" y="244" width="191" height="38" rx="19" fill="#443444"/>
+    <text x="194" y="270">CLASSIFICATION</text>
+    <text x="390" y="270" fill="#c8b8c1" font-size="18">ANALYTICS</text>
+  </g>
+  <g>
+    <path d="M824 248H1125" stroke="#634a56" stroke-width="4" stroke-linecap="round"/>
+    <path d="M848 248c41 0 40-82 82-82s42 82 82 82" fill="none" stroke="#e6a083" stroke-width="5" stroke-dasharray="7 9"/>
+    <circle cx="848" cy="248" r="10" fill="#e6a083"/>
+    <circle cx="930" cy="166" r="10" fill="#c6a2e6"/>
+    <circle cx="1012" cy="248" r="10" fill="#82a9f2"/>
+    <circle cx="1094" cy="248" r="10" fill="#79c9a2"/>
+    <g class="signal" fill="none" stroke="#c6a2e6" stroke-width="3">
+      <circle cx="930" cy="166" r="27" opacity=".6"/>
+      <circle cx="930" cy="166" r="43" opacity=".3"/>
+    </g>
+    <g fill="#e6a083">
+      <circle cx="848" cy="118" r="15"/><path d="M822 164c3-31 49-31 52 0z"/>
+    </g>
+    <g fill="#c6a2e6">
+      <circle cx="930" cy="102" r="15"/><path d="M904 148c3-31 49-31 52 0z"/>
+    </g>
+    <g fill="#82a9f2">
+      <circle cx="1012" cy="118" r="15"/><path d="M986 164c3-31 49-31 52 0z"/>
+    </g>
+    <g fill="#79c9a2">
+      <circle cx="1094" cy="118" r="15"/><path d="M1068 164c3-31 49-31 52 0z"/>
+    </g>
+  </g>
+</svg>

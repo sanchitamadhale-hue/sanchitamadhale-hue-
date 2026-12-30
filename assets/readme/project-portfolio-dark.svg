@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Personal Portfolio Website</title>
+  <desc id="desc">An original browser and phone illustration representing a responsive portfolio built with HTML and CSS.</desc>
+  <defs>
+    <style>
+      text { font-family: "DM Sans", "Segoe UI", sans-serif; }
+      .float { animation: float 8s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes float { 50% { transform: translateY(-5px); } }
+      @media (prefers-reduced-motion: reduce) { .float { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="#28243e"/>
+  <path d="M0 304H1200" stroke="#403a58" stroke-width="2"/>
+  <text x="52" y="58" fill="#c6b7ff" font-size="22" font-weight="700" letter-spacing="4">01  /  WEB DESIGN</text>
+  <text x="52" y="128" fill="#fbfaff" font-size="54" font-weight="800" letter-spacing="-2">Personal Portfolio Website</text>
+  <text x="54" y="184" fill="#d9d6e4" font-size="28">A responsive home for my profile, skills, and work.</text>
+  <g fill="#c6b7ff" font-size="21" font-weight="700">
+    <rect x="52" y="244" width="100" height="38" rx="19" fill="#39334f"/>
+    <text x="73" y="270">HTML</text>
+    <rect x="164" y="244" width="90" height="38" rx="19" fill="#39334f"/>
+    <text x="187" y="270">CSS</text>
+    <text x="276" y="270" fill="#b6b1c9" font-size="18">RESPONSIVE DESIGN</text>
+  </g>
+  <g class="float">
+    <rect x="818" y="61" width="272" height="206" rx="18" fill="#332f4a" stroke="#514a6b" stroke-width="3"/>
+    <path d="M818 99h272" stroke="#49445e" stroke-width="2"/>
+    <circle cx="842" cy="81" r="5" fill="#b7a2ff"/>
+    <circle cx="860" cy="81" r="5" fill="#82a9f2"/>
+    <circle cx="878" cy="81" r="5" fill="#79c9a2"/>
+    <rect x="840" y="117" width="83" height="126" rx="39" fill="#403a58"/>
+    <circle cx="881" cy="157" r="19" fill="#b7a2ff"/>
+    <path d="M855 207c6-24 46-24 52 0" fill="#82a9f2"/>
+    <path d="M946 134h104M946 156h77M946 190h107M946 211h83" stroke="#5c5870" stroke-width="8" stroke-linecap="round"/>
+    <path d="M946 173h54" stroke="#b7a2ff" stroke-width="8" stroke-linecap="round"/>
+    <rect x="1060" y="147" width="78" height="128" rx="17" fill="#332f4a" stroke="#514a6b" stroke-width="3"/>
+    <path d="M1076 177h47M1076 195h35M1076 231h47" stroke="#6a6381" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="1099" cy="251" r="5" fill="#b7a2ff"/>
+  </g>
+</svg>

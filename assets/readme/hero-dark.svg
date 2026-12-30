@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Lata Madhale — Computer Science Engineering student</title>
+  <desc id="desc">A dark editorial banner with an orbiting code-and-data illustration. Turning curiosity into thoughtful digital experiences.</desc>
+  <defs>
+    <style>
+      text { font-family: "DM Sans", "Segoe UI", sans-serif; }
+      .float { animation: float 9s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .orbit { animation: orbit 24s linear infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes float { 50% { transform: translateY(-7px); } }
+      @keyframes orbit { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) { .float, .orbit { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="400" rx="28" fill="#201d35"/>
+  <path d="M0 334H1200" stroke="#39344f" stroke-width="2"/>
+  <path d="M0 365H1200" stroke="#2d2943" stroke-width="1"/>
+  <g fill="none" stroke="#484063">
+    <circle cx="1000" cy="197" r="146" stroke-width="2"/>
+    <circle cx="1000" cy="197" r="112" stroke-width="1.5" stroke-dasharray="3 11"/>
+    <path d="M831 66h52M1093 304h61M845 295h28" stroke-width="2"/>
+  </g>
+  <g fill="#b7a2ff">
+    <circle cx="872" cy="197" r="5"/>
+    <circle cx="1000" cy="51" r="5"/>
+    <circle cx="1129" cy="222" r="4"/>
+  </g>
+  <g transform="translate(1000 197)">
+    <g class="orbit">
+      <circle cx="0" cy="-146" r="7" fill="#82a9f2"/>
+      <circle cx="0" cy="146" r="4" fill="#b7a2ff"/>
+    </g>
+  </g>
+  <g class="float">
+    <rect x="906" y="120" width="190" height="154" rx="18" fill="#2b2742" stroke="#48435f" stroke-width="2"/>
+    <circle cx="930" cy="143" r="4" fill="#b7a2ff"/>
+    <circle cx="944" cy="143" r="4" fill="#82a9f2"/>
+    <circle cx="958" cy="143" r="4" fill="#79c9a2"/>
+    <path d="M927 174h54M927 192h112M927 210h82" stroke="#5c5870" stroke-width="7" stroke-linecap="round"/>
+    <path d="M928 239h30" stroke="#b7a2ff" stroke-width="8" stroke-linecap="round"/>
+    <path d="m970 239 12-10 12 12 18-21 16 10 19-18" fill="none" stroke="#82a9f2" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <text x="70" y="64" fill="#c6b7ff" font-size="24" font-weight="700" letter-spacing="5">LEARNING ORBIT · 01</text>
+  <text x="67" y="159" fill="#fbfaff" font-size="88" font-weight="800" letter-spacing="-5">Lata Madhale</text>
+  <text x="72" y="220" fill="#9bbcff" font-size="37" font-weight="700">Computer Science Engineering Student</text>
+  <text x="72" y="282" fill="#dfdced" font-size="31" font-weight="500">Turning curiosity into thoughtful</text>
+  <text x="72" y="320" fill="#dfdced" font-size="31" font-weight="500">digital experiences.</text>
+  <text x="72" y="378" fill="#b6b1c9" font-size="18" font-weight="600" letter-spacing="2">CODE  ·  DATA  ·  CONTINUOUS LEARNING</text>
+</svg>

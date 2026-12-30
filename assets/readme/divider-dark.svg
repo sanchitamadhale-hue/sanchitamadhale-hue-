@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="72" viewBox="0 0 1200 72" role="img" aria-labelledby="title desc">
+  <title id="title">Section divider</title>
+  <desc id="desc">A thin muted line crossed by a small orbit marker.</desc>
+  <rect width="1200" height="72" fill="#201d35"/>
+  <path d="M24 36H1176" stroke="#47415e" stroke-width="2"/>
+  <circle cx="600" cy="36" r="13" fill="#201d35" stroke="#7c6ca4" stroke-width="2"/>
+  <circle cx="600" cy="36" r="4" fill="#c6b7ff"/>
+  <circle cx="624" cy="36" r="3" fill="#9bbcff"/>
+</svg>

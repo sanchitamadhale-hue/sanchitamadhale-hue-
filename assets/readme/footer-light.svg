@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="180" viewBox="0 0 1200 180" role="img" aria-labelledby="title desc">
+  <title id="title">Keep learning, keep building</title>
+  <desc id="desc">Closing banner for Lata Madhale, Computer Science Engineering student, with a quiet orbit of connected learning points.</desc>
+  <rect width="1200" height="180" rx="24" fill="#f2edff"/>
+  <path d="M0 142H1200" stroke="#e1d8f8" stroke-width="2"/>
+  <text x="48" y="70" fill="#202039" font-family="DM Sans, Segoe UI, sans-serif" font-size="42" font-weight="800">Keep learning. Keep building.</text>
+  <text x="50" y="116" fill="#7656dc" font-family="DM Sans, Segoe UI, sans-serif" font-size="23" font-weight="700">Lata Madhale  ·  Computer Science Engineering student</text>
+  <g fill="none" stroke="#cfc2f4" stroke-width="3">
+    <path d="M902 91h205"/>
+    <circle cx="902" cy="91" r="14" fill="#f2edff"/>
+    <circle cx="1004" cy="91" r="14" fill="#f2edff"/>
+    <circle cx="1107" cy="91" r="14" fill="#f2edff"/>
+  </g>
+  <circle cx="902" cy="91" r="5" fill="#7656dc"/>
+  <circle cx="1004" cy="91" r="5" fill="#5d8ee8"/>
+  <circle cx="1107" cy="91" r="5" fill="#65b393"/>
+  <text x="50" y="164" fill="#77788d" font-family="DM Sans, Segoe UI, sans-serif" font-size="15" font-weight="600" letter-spacing="2">A STUDENT PORTFOLIO</text>
+</svg>

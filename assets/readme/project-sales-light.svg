@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Sales Forecasting with Machine Learning</title>
+  <desc id="desc">A stylized chart of historical sales leading to an estimated trend, with no numerical results claimed.</desc>
+  <defs>
+    <style>
+      text { font-family: "DM Sans", "Segoe UI", sans-serif; }
+      .trace { animation: trace 10s ease-in-out infinite; }
+      @keyframes trace { 50% { opacity: .55; } }
+      @media (prefers-reduced-motion: reduce) { .trace { animation: none; } }
+    </style>
+  </defs>
+  <rect width="1200" height="340" rx="24" fill="#eaf1ff"/>
+  <path d="M0 304H1200" stroke="#d4e1fb" stroke-width="2"/>
+  <text x="52" y="58" fill="#4e74be" font-size="22" font-weight="700" letter-spacing="4">02  /  MACHINE LEARNING</text>
+  <text x="52" y="128" fill="#202039" font-size="58" font-weight="800" letter-spacing="-2">Sales Forecasting</text>
+  <text x="54" y="184" fill="#49485f" font-size="28">Historical sales data, explored for future trends.</text>
+  <g fill="#5278c2" font-size="21" font-weight="700">
+    <rect x="52" y="244" width="111" height="38" rx="19" fill="#fff"/>
+    <text x="72" y="270">PYTHON</text>
+    <rect x="175" y="244" width="222" height="38" rx="19" fill="#fff"/>
+    <text x="194" y="270">MACHINE LEARNING</text>
+    <text x="421" y="270" fill="#77788d" font-size="18">DATA</text>
+  </g>
+  <g>
+    <path d="M805 259H1137M805 205H1137M805 151H1137M805 97H1137" stroke="#d1dcf2" stroke-width="2" stroke-dasharray="5 9"/>
+    <path d="M817 250V210h34v40M874 250V184h34v66M931 250V199h34v51M988 250V151h34v99M1045 250V129h34v121" fill="#9eb7eb"/>
+    <path d="M817 196 891 181 948 169 1005 139 1072 115" fill="none" stroke="#5d8ee8" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M1072 115 1132 86" class="trace" fill="none" stroke="#7656dc" stroke-width="6" stroke-linecap="round" stroke-dasharray="8 9"/>
+    <circle cx="817" cy="196" r="7" fill="#5d8ee8"/>
+    <circle cx="1072" cy="115" r="7" fill="#5d8ee8"/>
+    <circle cx="1132" cy="86" r="7" fill="#7656dc"/>
+    <text x="817" y="291" fill="#77788d" font-size="16">HISTORICAL</text>
+    <text x="1056" y="291" fill="#7656dc" font-size="16">ESTIMATE</text>
+  </g>
+</svg>
