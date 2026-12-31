@@ -11,7 +11,7 @@
   <a href="#technology-toolkit">Technology toolkit</a>
 </p>
 
-## A little about me
+## A little about meee 
 
 I'm **Lata Madhale**, a Computer Science and Engineering student at **199-Government Polytechnic Sadalga**. I'm curious about software development, artificial intelligence, and data science, and I enjoy turning ideas into thoughtful digital experiences.
 
