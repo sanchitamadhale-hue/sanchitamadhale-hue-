@@ -98,4 +98,46 @@ Bachelor of Technology · Computer Science and Engineering
 
 ## Contact
 
-Email, LinkedIn, GitHub, and location appear as placeholders in the portfolio, so I have left them out rather than publish incorrect details. Add your real contact information and project repository links when available.
+The email and LinkedIn entries in the portfolio are sample placeholders; replace them with current contact details before publishing. The GitHub link points to the repository owner's profile.
+
+## Run locally
+
+This is a static website with no package installation or build step. From the project root, start Python's built-in web server:
+
+```powershell
+py -m http.server 8000
+```
+
+Then open <http://localhost:8000> in a browser. The section HTML is loaded with `fetch`, so serve the folder over HTTP rather than opening `index.html` directly with `file://`. Stop the server with `Ctrl+C`.
+
+## Project structure
+
+```text
+.
+├── index.html
+├── style.css
+├── script.js
+├── resume.html
+├── sections/
+│   ├── home/
+│   │   ├── section.html
+│   │   └── section.css
+│   ├── about/
+│   │   ├── section.html
+│   │   └── section.css
+│   ├── certificates/
+│   │   ├── section.html
+│   │   └── section.css
+│   ├── projects/
+│   │   ├── section.html
+│   │   └── section.css
+│   └── contact/
+│       ├── section.html
+│       └── section.css
+└── assets/
+    ├── images/
+    │   └── profile.jpeg
+    └── readme/
+```
+
+Update the sample email and LinkedIn URL in `sections/contact/section.html` with current contact details before publishing. The GitHub profile link points to this repository owner.
